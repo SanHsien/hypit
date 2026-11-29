@@ -186,3 +186,7 @@ Agent 會檢查環境，索要這條影片需要的憑據，生成素材並構�
 ## 許可證
 
 Hypit 採用 [Hypit 開源許可證 (MIT)](./LICENSE)。你創作的影片和其他產出歸你所有；第三方模型與服務可能另有條款。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
