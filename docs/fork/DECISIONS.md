@@ -836,3 +836,9 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 - **怎麼還原**：`git revert <本 commit>`；只想恢復某一項就把對應 workflow 的 `paths`／`paths-ignore` 段刪掉、或 `git checkout <本 commit>~1 -- .github/workflows/sync-hypihub-docs.yml`。上游若改 `sync-hypihub-docs.yml`，合併時的 modify/delete 衝突一律保持刪除。
 - **重新啟用與觀察**：推送後由維護者在 `https://github.com/SanHsien/hypit/actions` 按啟用；之後兩週每天看 `gh run list -R SanHsien/hypit -L 1` 的最新時間（API 的 `active` 不能當健康訊號）。
 - **驗證**：本機 YAML 解析 8 支 workflow 與 `dependabot.yml` 成功、`uses:` 全為 SHA；`tools/dev_check.ps1` 綠。Actions 暫停中，GitHub 上沒有實跑。
+
+## 2026-12-25：domutils 告警修補，torch／transformers 維持延後
+
+- `pnpm-workspace.yaml` 的覆寫把 `domutils` 統一到 4.1.2（GHSA-67qx-9g9r-35qr、GHSA-42h4-gpjh-8xhf 等）。這裡沒有 `cheerio`；`css-select` 7 本來就用 4.x，`htmlparser2` 10 只用到 `getFeed()` 與整包轉出，換版相容。
+- 驗證：`npm run check` 通過；完整測試 1107 項為 1075 通過、32 略過、0 失敗。`tools\dev_check.ps1` 內第二次跑同一套測試時，「abrupt capture exit-zero」一項在滿載下逾時（18 秒），與本次無關。
+- `services/whisperx` 的 `torch`、`transformers`：PyPI 上 `whisperx` 穩定版仍是 3.8.6（`torch~=2.8.0`、`huggingface-hub<1.0.0`），條件不變，維持延後。

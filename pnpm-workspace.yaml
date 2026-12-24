@@ -26,3 +26,6 @@ overrides:
   # release was 7.30.1). Engine 0.9.47 (2026-11-15) pins exactly 7.30.1 itself, so today this only
   # lifts it to the newest 7.x; it stays as the floor while the pin is exact. Stay inside 7.x.
   undici: ^7.30.1
+  # css-select 7 (via linkedom) and htmlparser2 (which only re-exports domutils) work with the
+  # patched 4.x. GHSA-67qx-9g9r-35qr / GHSA-42h4-gpjh-8xhf, added 2026-12-25.
+  domutils: ^4.1.2
