@@ -35,6 +35,9 @@ export function assertWindowsLockerSecret(secret: string, account: string): void
   }
 }
 
+/** A cold powershell.exe start can take longer than 10 seconds (upstream issue 776). */
+const windowsCredentialTimeoutMs = 30_000;
+
 /** The OS adapter owns this one child; Node owns its timeout, bounded output and termination. */
 export function windowsCredential(
   operation: "read" | "write" | "delete",
@@ -48,7 +51,7 @@ export function windowsCredential(
       "-NoLogo", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
       "-File", windowsScript, "-Operation", operation,
     ], {
-      shell: false, windowsHide: true, encoding: "utf8", timeout: 10_000,
+      shell: false, windowsHide: true, encoding: "utf8", timeout: windowsCredentialTimeoutMs,
       maxBuffer: 4 * 1024 * 1024,
     }, (error, stdout, stderr) => {
       if (error !== null) {

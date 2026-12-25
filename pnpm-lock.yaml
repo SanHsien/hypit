@@ -5,13 +5,16 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  hono: ^4.13.18
+  hono: ^4.13.26
   vitepress>vite: ^6.4.4
   nanoid: ^3.3.18
   puppeteer@<25.16.0: ^25.16.0
   '@hono/node-server': ^2.1.6
   undici: ^7.30.1
   domutils: ^4.1.2
+  css-what: ^8.1.0
+  postcss-selector-parser@<7.1.8: ^7.1.8
+  semver@>=7 <7.8.6: ^7.8.6
 
 importers:
 
@@ -4647,7 +4650,7 @@ packages:
     resolution: {integrity: sha512-p/KH9MnfNcsm3sR6x4lNgm5j+QN4Et8srKredl9DZfXiyZ1UQ3aQ2YVpFLbqktYN5JI+DB+VZFKM2PqE5hLKjQ==}
     engines: {node: '>=20'}
     peerDependencies:
-      hono: ^4.13.18
+      hono: ^4.13.26
 
   '@hyperframes/core@0.9.47':
     resolution: {integrity: sha512-iUngyuzA7clqkTfIByG9iUsjImTk1OZap3W1gi180zBVmDneRXmNPrnxQ8xVQsJupYe34mOrEeKzLdUzoO96kg==}
@@ -5636,14 +5639,9 @@ packages:
     resolution: {integrity: sha512-snmjEVXy+1LnwXdxhYvTMj1d9tOh4HxkA1YmoayVBeeyR2C14Pum7fcxJIm4SswYspVy866eYNwlH6xC3/VH5g==}
     engines: {node: '>=20.19.0'}
 
-  css-what@8.0.0:
-    resolution: {integrity: sha512-DH0Bqq3DNp5tdOReuNyAA+Ev4Y2GS5FMbZpeTLP6C4CDi0h5nL0BmUPChXw3o/qbHLDWHl49sbNqQVY7bMSDdw==}
+  css-what@8.1.0:
+    resolution: {integrity: sha512-P7VMq265N8+Qgb8o6dPpyGgq4oPa8kLaLKOadQva5Tk+JwPALXRh9TIqN3U4moxXJIUFrMFbgqg9D54FuWpGgQ==}
     engines: {node: '>=20.19.0'}
-
-  cssesc@3.0.0:
-    resolution: {integrity: sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==}
-    engines: {node: '>=4'}
-    hasBin: true
 
   cssom@0.5.0:
     resolution: {integrity: sha512-iKuQcq+NdHqlAcwUY0o/HL69XQrUaQdMjmStJ8JFmUaiiQErlhrmuigkg/CU4E2J0IyUKUrMAgl36TvN67MqTw==}
@@ -5758,8 +5756,8 @@ packages:
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
 
-  hono@4.13.18:
-    resolution: {integrity: sha512-H9q/E1XizaWstJxUW881dmLxEj+t/TrGGnyxINkm4+sK0qUwsMtFdo2BWI9Vs3cIS19MU6b6iCijoUoEf4f3DA==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hookable@5.5.3:
@@ -5931,8 +5929,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss-selector-parser@7.1.7:
-    resolution: {integrity: sha512-wWBro/7hJ40ye6TPiXkUQoXKCw23xSsjriUvqd7Uls9Sso3oLiON1flc18cCdnjgCRXw4fBVqUJJeOdDTh3P3g==}
+  postcss-selector-parser@7.2.1:
+    resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
   postcss@8.5.32:
@@ -6012,8 +6010,8 @@ packages:
   search-insights@2.17.3:
     resolution: {integrity: sha512-RQPdCYTa8A68uM2jwxoY842xDhvx3E5LFL1LxvxCNMev4o5mLuokczhzjAgGwUZBAmOKZknArSxLKmXtIi2AxQ==}
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -7117,9 +7115,9 @@ snapshots:
   '@fontsource/zcool-xiaowei@5.3.0':
     optional: true
 
-  '@hono/node-server@2.1.6(hono@4.13.18)':
+  '@hono/node-server@2.1.6(hono@4.13.28)':
     dependencies:
-      hono: 4.13.18
+      hono: 4.13.28
 
   '@hyperframes/core@0.9.47(@types/node@24.10.1)':
     dependencies:
@@ -7139,10 +7137,10 @@ snapshots:
 
   '@hyperframes/engine@0.9.47(@types/node@24.10.1)':
     dependencies:
-      '@hono/node-server': 2.1.6(hono@4.13.18)
+      '@hono/node-server': 2.1.6(hono@4.13.28)
       '@hyperframes/core': 0.9.47(@types/node@24.10.1)
       '@hyperframes/parsers': 0.9.47
-      hono: 4.13.18
+      hono: 4.13.28
       linkedom: 0.18.13
       puppeteer: 25.16.0
       puppeteer-core: 25.17.0
@@ -7164,7 +7162,7 @@ snapshots:
       ignore: 5.3.2
       linkedom: 0.18.13
       postcss: 8.5.35
-      postcss-selector-parser: 7.1.7
+      postcss-selector-parser: 7.2.1
     transitivePeerDependencies:
       - canvas
 
@@ -7182,13 +7180,13 @@ snapshots:
 
   '@hyperframes/producer@0.9.47(@types/node@24.10.1)':
     dependencies:
-      '@hono/node-server': 2.1.6(hono@4.13.18)
+      '@hono/node-server': 2.1.6(hono@4.13.28)
       '@hyperframes/core': 0.9.47(@types/node@24.10.1)
       '@hyperframes/engine': 0.9.47(@types/node@24.10.1)
       '@hyperframes/lint': 0.9.47
       '@hyperframes/parsers': 0.9.47
       '@hyperframes/studio-server': 0.9.47(@types/node@24.10.1)
-      hono: 4.13.18
+      hono: 4.13.28
       linkedom: 0.18.13
       postcss: 8.5.32
       puppeteer: 25.16.0
@@ -7205,10 +7203,10 @@ snapshots:
     dependencies:
       '@hyperframes/core': 0.9.47(@types/node@24.10.1)
       '@hyperframes/parsers': 0.9.47
-      hono: 4.13.18
+      hono: 4.13.28
       linkedom: 0.18.13
       postcss: 8.5.35
-      postcss-selector-parser: 7.1.7
+      postcss-selector-parser: 7.2.1
     optionalDependencies:
       sharp: 0.35.5(@types/node@24.10.1)
     transitivePeerDependencies:
@@ -7929,14 +7927,12 @@ snapshots:
   css-select@7.0.0:
     dependencies:
       boolbase: 2.0.0
-      css-what: 8.0.0
+      css-what: 8.1.0
       domhandler: 6.0.1
       domutils: 4.1.2
       nth-check: 3.0.1
 
-  css-what@8.0.0: {}
-
-  cssesc@3.0.0: {}
+  css-what@8.1.0: {}
 
   cssom@0.5.0: {}
 
@@ -8083,7 +8079,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
 
-  hono@4.13.18: {}
+  hono@4.13.28: {}
 
   hookable@5.5.3: {}
 
@@ -8246,9 +8242,8 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss-selector-parser@7.1.7:
+  postcss-selector-parser@7.2.1:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss@8.5.32:
@@ -8428,13 +8423,13 @@ snapshots:
 
   search-insights@2.17.3: {}
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   sharp@0.35.5(@types/node@24.10.1):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       '@img/sharp-darwin-arm64': 0.35.5
       '@img/sharp-darwin-x64': 0.35.5

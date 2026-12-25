@@ -1,11 +1,11 @@
 {
   "repo": "https://github.com/hypit-ai/hypit.git",
   "branch": "main",
-  "reviewed_through": "9a6f688c39829857d50dc596fa1218565585a9da",
-  "reviewed_release": "v0.3.3",
-  "reviewed_date": "2026-11-20",
-  "reviewed_pr_through": 537,
-  "reviewed_issue_through": 533,
+  "reviewed_through": "11ddf34c5a5f20cc17e82e9277fc879d2c371fd3",
+  "reviewed_release": "v0.3.8",
+  "reviewed_date": "2026-12-25",
+  "reviewed_pr_through": 797,
+  "reviewed_issue_through": 776,
   "track": "release",
   "decision_log": "docs/fork/DECISIONS.md",
   "monitored": [

@@ -9,7 +9,8 @@ packages:
 overrides:
   # @hyperframes/* pin hono to exactly 4.12.32; fixes are 4.12.34 / 4.13.5. The 2026-11-12
   # advisory batch (GHSA-4m76-xfj5-7975 and others) is fixed from 4.13.16.
-  hono: ^4.13.18
+  # 4.13.26 also fixes GHSA-fchq-xxfc-3c5m.
+  hono: ^4.13.26
   # vitepress 1.x asks for vite ^5.4.14, which has no patched release; 6.4.4 is the fixed 6.x.
   vitepress>vite: ^6.4.4
   # postcss 8.5.25 (via @hyperframes/core) resolves nanoid 3.3.16; 3.3.18 is the fixed 3.x.
@@ -29,3 +30,8 @@ overrides:
   # css-select 7 (via linkedom) and htmlparser2 (which only re-exports domutils) work with the
   # patched 4.x. GHSA-67qx-9g9r-35qr / GHSA-42h4-gpjh-8xhf, added 2026-12-25.
   domutils: ^4.1.2
+  # css-select 7 (via linkedom): css-what fixes GHSA-2xp8-p559-r942 / GHSA-4x64-245j-54h4 /
+  # GHSA-9j36-46c5-8qff. Added 2026-12-25 with the two transitive fixes below.
+  css-what: ^8.1.0
+  "postcss-selector-parser@<7.1.8": ^7.1.8
+  "semver@>=7 <7.8.6": ^7.8.6

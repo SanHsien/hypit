@@ -842,3 +842,19 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 - `pnpm-workspace.yaml` 的覆寫把 `domutils` 統一到 4.1.2（GHSA-67qx-9g9r-35qr、GHSA-42h4-gpjh-8xhf 等）。這裡沒有 `cheerio`；`css-select` 7 本來就用 4.x，`htmlparser2` 10 只用到 `getFeed()` 與整包轉出，換版相容。
 - 驗證：`npm run check` 通過；完整測試 1107 項為 1075 通過、32 略過、0 失敗。`tools\dev_check.ps1` 內第二次跑同一套測試時，「abrupt capture exit-zero」一項在滿載下逾時（18 秒），與本次無關。
 - `services/whisperx` 的 `torch`、`transformers`：PyPI 上 `whisperx` 穩定版仍是 3.8.6（`torch~=2.8.0`、`huggingface-hub<1.0.0`），條件不變，維持延後。
+
+## 2026-12-25：上游 v0.3.4–v0.3.8（13 筆 commit）、PR #538–#797、issue #538–#776
+
+本 fork 的程式基底仍是 v0.2.8 加移植，升 0.3 的條件不變。
+
+| 項目 | 判定 | 理由 |
+| --- | --- | --- |
+| `noiz-audio`、`happywan` 兩個新模型套件與 HypiHub 路由（#545–#558、#568） | 延後 | 接在 0.3 的 `provider-hypihub` 上；併入升 0.3 |
+| #570 教學影片改由 `assets.hypit.ai` 提供 | 不適用 | 對應的是 0.3 的快速入門 |
+| 併入 `next`、`codex/nle-integrated` 的 216 筆 PR | 延後 | 0.4 的 NLE／WebGPU 重寫，`picture-program`、`nle-studio`、`render-local` 在本 fork 不存在 |
+| issue #776：Windows 憑證寫入在 PowerShell 冷啟動時超過 10 秒而失敗 | **採用** | `credential-store-os/src/windows.ts` 有同一個上限；改為 30 秒 |
+| issue #559：鎖檔相依弱點清單 | 已處理 | 本 fork 由 Dependabot 追蹤，見下一段 |
+| issue #603–#609、open PR #538、#539、#591、#592、#594、#600、#616、#667、#795 | 延後 | 上游尚未合併；觸發條件是合併進 `main` 或本 fork 重現 |
+| issue #550、#585、#727 | 不適用 | 功能要求或無內容 |
+
+**相依安全更新**：`hono` 4.13.28、`css-what` 8.1.0、`postcss-selector-parser` 7.2.1、`semver` 7.8.6。`services/whisperx` 的 `pillow`（GHSA-rr9w-vmjp-9cg9）沒有修正版，只影響 `ImageMath`，本 repo 沒有使用；有修正版時由 Dependabot 帶入。CodeQL action 升到 4.39.7。
