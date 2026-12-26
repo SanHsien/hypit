@@ -872,3 +872,9 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 - 沒有測：GPU。Windows 上 PyPI 的 `torch` 只有 CPU 版，不受影響；Linux 的 `torch` 改帶 CUDA 13 函式庫，`ctranslate2` 若需要 CUDA 12 要自行安裝。也沒有逐一測英文以外的對齊模型。
 - `pillow`（GHSA-rr9w-vmjp-9cg9）沒有修正版，只影響 `ImageMath` 的除法與取餘數；本 repo 沒有使用 `ImageMath`，以「不受影響」關閉警示。
 - 什麼時候移除：穩定版 `whisperx` 自己允許這些版本。
+
+## 2026-12-26：CI 只在 Windows 跑
+
+維護者只使用 Windows（2026-12-22 決定不維護 macOS 與 Linux）。`automation-check.yml` 的單元測試改在 Windows 跑。
+
+**重審條件**：要在 Linux 或 macOS 上實際使用時。
