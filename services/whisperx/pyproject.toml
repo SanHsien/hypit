@@ -24,5 +24,16 @@ where = ["src"]
 
 [tool.uv]
 package = true
+# whisperx 3.8.6 pins torch 2.8 and huggingface-hub <1, where the torch and transformers
+# advisories have no fix. Lift the family together; see docs/fork/DECISIONS.md.
+# Drop these once a stable whisperx allows the patched versions itself.
+override-dependencies = [
+  "huggingface-hub>=2.4.0,<3",
+  "torch>=2.13.0,<3",
+  "torchaudio>=2.11.1,<3",
+  "torchcodec>=1.0.0,<2; (sys_platform == 'linux' and platform_machine == 'x86_64') or sys_platform == 'darwin' or sys_platform == 'win32'",
+  "torchvision>=0.28.0",
+  "transformers>=5.25.0,<6",
+]
 # Rebuild this small service wheel when its packaged Python implementation changes.
 cache-keys = [{ file = "pyproject.toml" }, { file = "src/**/*.py" }]

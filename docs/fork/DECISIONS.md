@@ -863,3 +863,12 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 
 - 升級同主版本的更新：`@fontsource-variable/*`、`@fontsource/*` 字型、AWS SDK 3.1197.0、`koffi` 3.5.1、`sharp` 0.35.6、`tsx` 4.23.16、`vite` 8.4.6、`@puppeteer/browsers` 3.3.3、`actions/setup-node` 7.2.0。
 - 延後跨主版本的更新：字型套件 `@fontsource*` 6.0（2026-12-26 才發布）、`puppeteer-core` 26、`rollup` 5、`typescript` 7、`@types/node` 26、`@hyperframes/*` 0.10。各自缺什麼驗證寫在 `.github/dependency-deferrals.json`，登錄版本更新後會自動失效。
+
+## 2026-12-26：`torch`、`transformers` 警示修正（取代先前的延後）
+
+`services/whisperx` 用 `override-dependencies` 把 `torch` 升到 2.16.0、`transformers` 5.27.1、`huggingface-hub` 2.8.0，連同 `torchaudio` 2.11.1、`torchvision` 0.29.2、`torchcodec` 1.0.0。`whisperx` 3.8.6 的版本限制比較舊，但實測可用。
+
+- 實測：同一段合成英文語音，用新舊兩套環境跑「準備模型 → 轉錄 → 對齊」，15 個字的起訖時間完全相同；`transformers` 那條對齊路徑（`facebook/wav2vec2-base-960h`）結果也相同。服務測試 20 項通過。
+- 沒有測：GPU。Windows 上 PyPI 的 `torch` 只有 CPU 版，不受影響；Linux 的 `torch` 改帶 CUDA 13 函式庫，`ctranslate2` 若需要 CUDA 12 要自行安裝。也沒有逐一測英文以外的對齊模型。
+- `pillow`（GHSA-rr9w-vmjp-9cg9）沒有修正版，只影響 `ImageMath` 的除法與取餘數；本 repo 沒有使用 `ImageMath`，以「不受影響」關閉警示。
+- 什麼時候移除：穩定版 `whisperx` 自己允許這些版本。
