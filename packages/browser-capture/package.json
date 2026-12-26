@@ -8,9 +8,9 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@puppeteer/browsers": "3.2.7",
+    "@puppeteer/browsers": "3.3.3",
     "puppeteer-core": "25.17.0",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "hypit": {
     "captureBrowser": {
