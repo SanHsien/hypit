@@ -878,3 +878,8 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 維護者只使用 Windows（2026-12-22 決定不維護 macOS 與 Linux）。`automation-check.yml` 的單元測試改在 Windows 跑。
 
 **重審條件**：要在 Linux 或 macOS 上實際使用時。
+
+## 2026-12-26：上游 PR #798、issue #799
+
+- **#798（等上游）**：`hypit vocabulary` 增加 `--project`。是新選項，不是修錯；在專案資料夾內執行即可，等合併後隨版本同步。
+- **#799（不處理）**：沒有可重現的步驟，看不出是哪一段程式的問題。
