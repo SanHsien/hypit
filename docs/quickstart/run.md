@@ -314,7 +314,7 @@ When an author package such as Fontsource is missing, `check`/`plan` report the 
 example:
 
 ```bash
-hypit packages install @fontsource-variable/inter@5.3.0
+hypit packages install @fontsource-variable/inter@5.3.2
 ```
 
 `hypit runtime up` manages dependencies, the background Worker and external programs; `build` does

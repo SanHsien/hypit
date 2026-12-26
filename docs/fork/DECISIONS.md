@@ -862,4 +862,4 @@ packages/studio/src/ui/main.ts(19,8): error TS2882: Cannot find module or type d
 ## 2026-12-25：相依套件整批更新
 
 - 升級同主版本的更新：`@fontsource-variable/*`、`@fontsource/*` 字型、AWS SDK 3.1197.0、`koffi` 3.5.1、`sharp` 0.35.6、`tsx` 4.23.16、`vite` 8.4.6、`@puppeteer/browsers` 3.3.3、`actions/setup-node` 7.2.0。
-- 延後跨主版本的更新：`puppeteer-core` 26、`rollup` 5、`typescript` 7、`@types/node` 26、`@hyperframes/*` 0.10。各自缺什麼驗證寫在 `.github/dependency-deferrals.json`，登錄版本更新後會自動失效。
+- 延後跨主版本的更新：字型套件 `@fontsource*` 6.0（2026-12-26 才發布）、`puppeteer-core` 26、`rollup` 5、`typescript` 7、`@types/node` 26、`@hyperframes/*` 0.10。各自缺什麼驗證寫在 `.github/dependency-deferrals.json`，登錄版本更新後會自動失效。

@@ -259,7 +259,7 @@ OpenCV 等本地 Python 程式時，才需要先安裝 [`uv`](https://docs.astra
 作者側缺少 Fontsource 等上游包時，`check`/`plan` 會給出精確命令，例如：
 
 ```bash
-hypit packages install @fontsource-variable/inter@5.3.0
+hypit packages install @fontsource-variable/inter@5.3.2
 ```
 
 `hypit runtime up` 管理依賴、後臺 Worker 和外部程式；`build` 不做部署準備。

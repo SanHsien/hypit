@@ -18,12 +18,444 @@
       "reason": "major above 4.68.3, not verified on 2026-12-25; missing verification: the npm package build and its content check with rollup 5 plugins."
     },
     "@hyperframes/engine": {
-      "deferredLatest": "0.10.71",
+      "deferredLatest": "0.10.73",
       "reason": "0.x minor above 0.9.47, not verified on 2026-12-25; missing verification: a rendered comparison of provider-hyperframes-local output. Upstream v0.3.8 is the natural point to move, see docs/fork/DECISIONS.md."
     },
     "@hyperframes/producer": {
-      "deferredLatest": "0.10.71",
+      "deferredLatest": "0.10.73",
       "reason": "0.x minor above 0.9.47, not verified on 2026-12-25; missing verification: a rendered comparison of provider-hyperframes-local output. Upstream v0.3.8 is the natural point to move, see docs/fork/DECISIONS.md."
+    },
+    "@fontsource-variable/archivo": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/bodoni-moda": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/cabin": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/caveat": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/cinzel": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/cormorant-garamond": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/crimson-pro": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/dm-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/eb-garamond": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/figtree": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/fira-code": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/fraunces": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/fredoka": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/geist": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/geist-mono": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/instrument-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/inter": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/jetbrains-mono": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/josefin-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/jost": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/league-spartan": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/lexend": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/libre-baskerville": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/lora": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/manrope": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/merriweather": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/montserrat": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/mulish": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/newsreader": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-emoji": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-naskh-arabic": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-arabic": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-devanagari": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-hebrew": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-hk": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-jp": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-kr": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-sc": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-tc": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-sans-thai": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-serif-jp": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-serif-kr": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-serif-sc": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/noto-serif-tc": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/nunito-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/onest": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/open-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/oswald": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/outfit": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/playfair-display": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/playpen-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/plus-jakarta-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/quicksand": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/raleway": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/rethink-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/roboto": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/roboto-condensed": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/roboto-mono": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/roboto-slab": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/rubik": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/shantell-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/sora": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/source-serif-4": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/space-grotesk": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/unbounded": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/urbanist": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/vollkorn": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource-variable/work-sans": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/abril-fatface": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/alfa-slab-one": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/anton": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/architects-daughter": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/archivo-black": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/bangers": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/barlow": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/barlow-condensed": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/bebas-neue": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/black-ops-one": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/bungee": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/coming-soon": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/dm-serif-display": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/fira-sans-condensed": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/gloock": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/handlee": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/ibm-plex-mono": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/instrument-serif": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/kalam": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/kanit": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/lato": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/lilita-one": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/liu-jian-mao-cao": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/long-cang": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/luckiest-guy": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/ma-shan-zheng": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/pacifico": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/patrick-hand": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/permanent-marker": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/pinyon-script": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/poppins": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/righteous": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/satisfy": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/shadows-into-light": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/short-stack": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/space-mono": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/zcool-kuaile": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/zcool-qingke-huangyou": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
+    },
+    "@fontsource/zcool-xiaowei": {
+      "deferredLatest": "6.0.0",
+      "reason": "major released 2026-12-26, not verified; missing verification: the file names and CSS that packages/fonts-open reads from the 6.x packages, and a rendered comparison."
     }
   }
 }

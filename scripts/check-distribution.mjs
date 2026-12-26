@@ -73,7 +73,11 @@ try {
   profile.endpoints["hyperframes.local"].config.browserGpu = "software";
   profile.endpoints["hyperframes.local"].config.browserCacheDirectory = join(root, "render-browser");
   await writeFile(profilePath, JSON.stringify(profile, null, 2));
-  await hypit(["packages", "install", "@fontsource-variable/inter@5.3.0"]);
+  // The CLI asks for the exact version fonts-open declares, so read it instead of repeating it here.
+  const fontVersion = JSON.parse(
+    await readFile(new URL("../packages/fonts-open/package.json", import.meta.url), "utf8"),
+  ).optionalDependencies["@fontsource-variable/inter"];
+  await hypit(["packages", "install", `@fontsource-variable/inter@${fontVersion}`]);
   await hypit(["check", "chat.svml", "--workspace", project]);
   const missingBrowser = await hypit(["doctor", ...scope, "--json"], true, 1);
   assert.match(missingBrowser, /Render browser is unavailable/u);
